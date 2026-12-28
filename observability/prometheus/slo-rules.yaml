@@ -1,0 +1,118 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: reliabilityops-slo
+  namespace: monitoring
+  labels:
+    release: monitoring
+spec:
+  groups:
+    - name: reliabilityops.slo
+      interval: 15s
+      rules:
+
+        - record: reliabilityops:requests:rate1m
+          expr: |
+            sum(rate(http_requests_total{
+              namespace="reliabilityops",
+              service="order-api",
+              status=~"2..|3..|5.."
+            }[1m]))
+
+        - record: reliabilityops:requests:rate5m
+          expr: |
+            sum(rate(http_requests_total{
+              namespace="reliabilityops",
+              service="order-api",
+              status=~"2..|3..|5.."
+            }[5m]))
+
+        - record: reliabilityops:error_ratio:rate1m
+          expr: |
+            (
+              (sum(rate(http_requests_total{
+                namespace="reliabilityops",
+                service="order-api",
+                status=~"5.."
+              }[1m])) or vector(0))
+              / reliabilityops:requests:rate1m
+            ) and (reliabilityops:requests:rate1m > 0)
+
+        - record: reliabilityops:error_ratio:rate5m
+          expr: |
+            (
+              (sum(rate(http_requests_total{
+                namespace="reliabilityops",
+                service="order-api",
+                status=~"5.."
+              }[5m])) or vector(0))
+              / reliabilityops:requests:rate5m
+            ) and (reliabilityops:requests:rate5m > 0)
+
+        - alert: OrderAPIErrorBudgetFastBurn
+          expr: |
+            (reliabilityops:error_ratio:rate1m / 0.001 > 10)
+            and
+            (reliabilityops:error_ratio:rate5m / 0.001 > 10)
+            and
+            (reliabilityops:requests:rate1m > 0.2)
+          for: 30s
+          labels:
+            severity: critical
+            service: order-api
+          annotations:
+            summary: "Order API error budget burning rapidly"
+
+        - alert: OrderAPIHighLatency
+          expr: |
+            histogram_quantile(
+              0.95,
+              sum by (le) (
+                rate(http_request_duration_seconds_bucket{
+                  namespace="reliabilityops",
+                  service="order-api"
+                }[1m])
+              )
+            ) > 0.3
+          for: 30s
+          labels:
+            severity: warning
+            service: order-api
+          annotations:
+            summary: "Order API P95 latency exceeds 300ms"
+
+        - alert: OrderAPIReplicasUnavailable
+          expr: |
+            kube_deployment_status_replicas_available{
+              namespace="reliabilityops",
+              deployment="order-api"
+            }
+            <
+            kube_deployment_spec_replicas{
+              namespace="reliabilityops",
+              deployment="order-api"
+            }
+          for: 1m
+          labels:
+            severity: warning
+            service: order-api
+          annotations:
+            summary: "Order API has unavailable replicas"
+
+        - alert: OrderAPIMonitoringUnavailable
+          expr: |
+            absent(up{
+              namespace="reliabilityops",
+              service="order-api"
+            })
+            or
+            sum(up{
+              namespace="reliabilityops",
+              service="order-api"
+            }) == 0
+          for: 30s
+          labels:
+            severity: critical
+            service: order-api
+          annotations:
+            summary: "No healthy Order API monitoring targets"

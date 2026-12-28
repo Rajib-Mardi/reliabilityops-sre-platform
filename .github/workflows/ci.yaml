@@ -1,0 +1,78 @@
+name: ReliabilityOps CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and Reliability Tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Validate Python source code
+        run: |
+          python3 -m compileall -q \
+            app \
+            automation \
+            observability/grafana \
+            tests
+
+      - name: Validate Grafana dashboard JSON
+        run: |
+          python3 -m json.tool \
+            observability/grafana/sre-dashboard.json \
+            > /dev/null
+
+      - name: Build Docker image
+        run: |
+          docker build \
+            -t reliabilityops/order-api:ci \
+            ./app
+
+      - name: Verify non-root container
+        run: |
+          USER_ID=$(docker run --rm \
+            --entrypoint id \
+            reliabilityops/order-api:ci -u)
+
+          test "$USER_ID" = "10001"
+
+          echo "Non-root container verified: UID $USER_ID"
+
+      - name: Start application container
+        run: |
+          docker run -d \
+            --name reliabilityops-ci \
+            -p 127.0.0.1:18080:8000 \
+            reliabilityops/order-api:ci
+
+      - name: Run API reliability smoke tests
+        env:
+          BASE_URL: http://127.0.0.1:18080
+        run: |
+          python3 -u tests/smoke_test.py
+
+      - name: Collect application logs
+        if: always()
+        run: |
+          docker logs reliabilityops-ci 2>&1 || true
+
+      - name: Cleanup test container
+        if: always()
+        run: |
+          docker rm -f reliabilityops-ci || true
