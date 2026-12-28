@@ -1,0 +1,18 @@
+[2026-12-28T19:45:19.685695+00:00] Verified healthy revision: 3
+[2026-12-28T19:45:19.685853+00:00] Verified healthy image: reliabilityops/order-api:v1
+[2026-12-28T19:45:19.685857+00:00] Pre-deployment checks passed
+[2026-12-28T19:45:19.685862+00:00] Deploying invalid image: reliabilityops/order-api:rollback-demo-missing
+[2026-12-28T19:45:19.740292+00:00] Monitoring rollout progress
+Waiting for deployment "order-api" rollout to finish: 1 out of 3 new replicas have been updated...
+error: deployment "order-api" exceeded its progress deadline
+[2026-12-28T19:46:50.083356+00:00] Failure detected after 90.40s
+[2026-12-28T19:46:50.083433+00:00] Reason: ProgressDeadlineExceeded
+[2026-12-28T19:46:50.083446+00:00] Automatically restoring revision 3
+deployment.apps/order-api rolled back
+deployment "order-api" successfully rolled out
+[2026-12-28T19:46:50.244320+00:00] ROLLBACK SUCCESSFUL
+[2026-12-28T19:46:50.244353+00:00] Restored image: reliabilityops/order-api:v1
+[2026-12-28T19:46:50.244357+00:00] Available replicas: 3
+[2026-12-28T19:46:50.244364+00:00] Detection time: 90.40s
+[2026-12-28T19:46:50.244367+00:00] Rollback recovery time: 0.16s
+[2026-12-28T19:46:50.244369+00:00] Total rollout and recovery time: 90.56s

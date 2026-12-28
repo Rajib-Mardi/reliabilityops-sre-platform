@@ -1,0 +1,779 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: /scripts/autoscaling-test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 30 max VUs, 4m30s max duration (incl. graceful stop):
+              * autoscaling: Up to 10.00 iterations/s for 4m0s over 5 stages (maxVUs: 12-30, gracefulStop: 30s)
+
+
+running (0m01.0s), 00/12 VUs, 0 complete and 0 interrupted iterations
+autoscaling   [   0% ] 00/12 VUs  0m01.0s/4m0s  01.02 iters/s
+
+running (0m02.0s), 01/12 VUs, 1 complete and 0 interrupted iterations
+autoscaling   [   1% ] 01/12 VUs  0m02.0s/4m0s  01.08 iters/s
+
+running (0m03.0s), 01/12 VUs, 2 complete and 0 interrupted iterations
+autoscaling   [   1% ] 01/12 VUs  0m03.0s/4m0s  01.11 iters/s
+
+running (0m04.0s), 00/12 VUs, 4 complete and 0 interrupted iterations
+autoscaling   [   2% ] 00/12 VUs  0m04.0s/4m0s  01.14 iters/s
+
+running (0m05.0s), 00/12 VUs, 5 complete and 0 interrupted iterations
+autoscaling   [   2% ] 00/12 VUs  0m05.0s/4m0s  01.17 iters/s
+
+running (0m06.0s), 00/12 VUs, 6 complete and 0 interrupted iterations
+autoscaling   [   2% ] 00/12 VUs  0m06.0s/4m0s  01.20 iters/s
+
+running (0m07.0s), 00/12 VUs, 7 complete and 0 interrupted iterations
+autoscaling   [   3% ] 00/12 VUs  0m07.0s/4m0s  01.22 iters/s
+
+running (0m08.0s), 01/12 VUs, 8 complete and 0 interrupted iterations
+autoscaling   [   3% ] 01/12 VUs  0m08.0s/4m0s  01.28 iters/s
+
+running (0m09.0s), 00/12 VUs, 10 complete and 0 interrupted iterations
+autoscaling   [   4% ] 00/12 VUs  0m09.0s/4m0s  01.30 iters/s
+
+running (0m10.0s), 00/12 VUs, 11 complete and 0 interrupted iterations
+autoscaling   [   4% ] 00/12 VUs  0m10.0s/4m0s  01.33 iters/s
+
+running (0m11.0s), 00/12 VUs, 12 complete and 0 interrupted iterations
+autoscaling   [   5% ] 00/12 VUs  0m11.0s/4m0s  01.35 iters/s
+
+running (0m12.0s), 00/12 VUs, 14 complete and 0 interrupted iterations
+autoscaling   [   5% ] 00/12 VUs  0m12.0s/4m0s  01.40 iters/s
+
+running (0m13.0s), 00/12 VUs, 15 complete and 0 interrupted iterations
+autoscaling   [   5% ] 00/12 VUs  0m13.0s/4m0s  01.43 iters/s
+
+running (0m14.0s), 00/12 VUs, 17 complete and 0 interrupted iterations
+autoscaling   [   6% ] 00/12 VUs  0m14.0s/4m0s  01.47 iters/s
+
+running (0m15.0s), 00/12 VUs, 18 complete and 0 interrupted iterations
+autoscaling   [   6% ] 00/12 VUs  0m15.0s/4m0s  01.49 iters/s
+
+running (0m16.0s), 01/12 VUs, 19 complete and 0 interrupted iterations
+autoscaling   [   7% ] 01/12 VUs  0m16.0s/4m0s  01.54 iters/s
+
+running (0m17.0s), 00/12 VUs, 21 complete and 0 interrupted iterations
+autoscaling   [   7% ] 00/12 VUs  0m17.0s/4m0s  01.56 iters/s
+
+running (0m18.0s), 00/12 VUs, 23 complete and 0 interrupted iterations
+autoscaling   [   7% ] 00/12 VUs  0m18.0s/4m0s  01.60 iters/s
+
+running (0m19.0s), 00/12 VUs, 24 complete and 0 interrupted iterations
+autoscaling   [   8% ] 00/12 VUs  0m19.0s/4m0s  01.62 iters/s
+
+running (0m20.0s), 00/12 VUs, 26 complete and 0 interrupted iterations
+autoscaling   [   8% ] 00/12 VUs  0m20.0s/4m0s  01.66 iters/s
+
+running (0m21.0s), 00/12 VUs, 28 complete and 0 interrupted iterations
+autoscaling   [   9% ] 00/12 VUs  0m21.0s/4m0s  01.70 iters/s
+
+running (0m22.0s), 01/12 VUs, 29 complete and 0 interrupted iterations
+autoscaling   [   9% ] 01/12 VUs  0m22.0s/4m0s  01.74 iters/s
+
+running (0m23.0s), 00/12 VUs, 31 complete and 0 interrupted iterations
+autoscaling   [  10% ] 00/12 VUs  0m23.0s/4m0s  01.76 iters/s
+
+running (0m24.0s), 00/12 VUs, 33 complete and 0 interrupted iterations
+autoscaling   [  10% ] 00/12 VUs  0m24.0s/4m0s  01.80 iters/s
+
+running (0m25.0s), 00/12 VUs, 35 complete and 0 interrupted iterations
+autoscaling   [  10% ] 00/12 VUs  0m25.0s/4m0s  01.83 iters/s
+
+running (0m26.0s), 01/12 VUs, 36 complete and 0 interrupted iterations
+autoscaling   [  11% ] 01/12 VUs  0m26.0s/4m0s  01.87 iters/s
+
+running (0m27.0s), 01/12 VUs, 38 complete and 0 interrupted iterations
+autoscaling   [  11% ] 01/12 VUs  0m27.0s/4m0s  01.91 iters/s
+
+running (0m28.0s), 01/12 VUs, 40 complete and 0 interrupted iterations
+autoscaling   [  12% ] 01/12 VUs  0m28.0s/4m0s  01.94 iters/s
+
+running (0m29.0s), 00/12 VUs, 42 complete and 0 interrupted iterations
+autoscaling   [  12% ] 00/12 VUs  0m29.0s/4m0s  01.96 iters/s
+
+running (0m30.0s), 00/12 VUs, 44 complete and 0 interrupted iterations
+autoscaling   [  12% ] 00/12 VUs  0m30.0s/4m0s  01.99 iters/s
+
+running (0m31.0s), 01/12 VUs, 46 complete and 0 interrupted iterations
+autoscaling   [  13% ] 01/12 VUs  0m31.0s/4m0s  02.31 iters/s
+
+running (0m32.0s), 00/12 VUs, 49 complete and 0 interrupted iterations
+autoscaling   [  13% ] 00/12 VUs  0m32.0s/4m0s  02.53 iters/s
+
+running (0m33.0s), 01/12 VUs, 51 complete and 0 interrupted iterations
+autoscaling   [  14% ] 01/12 VUs  0m33.0s/4m0s  02.83 iters/s
+
+running (0m34.0s), 01/12 VUs, 54 complete and 0 interrupted iterations
+autoscaling   [  14% ] 01/12 VUs  0m34.0s/4m0s  03.10 iters/s
+
+running (0m35.0s), 01/12 VUs, 57 complete and 0 interrupted iterations
+autoscaling   [  15% ] 01/12 VUs  0m35.0s/4m0s  03.35 iters/s
+
+running (0m36.0s), 00/12 VUs, 61 complete and 0 interrupted iterations
+autoscaling   [  15% ] 00/12 VUs  0m36.0s/4m0s  03.58 iters/s
+
+running (0m37.0s), 01/12 VUs, 64 complete and 0 interrupted iterations
+autoscaling   [  15% ] 01/12 VUs  0m37.0s/4m0s  03.86 iters/s
+
+running (0m38.0s), 01/12 VUs, 68 complete and 0 interrupted iterations
+autoscaling   [  16% ] 01/12 VUs  0m38.0s/4m0s  04.13 iters/s
+
+running (0m39.0s), 00/12 VUs, 73 complete and 0 interrupted iterations
+autoscaling   [  16% ] 00/12 VUs  0m39.0s/4m0s  04.38 iters/s
+
+running (0m40.0s), 01/12 VUs, 77 complete and 0 interrupted iterations
+autoscaling   [  17% ] 01/12 VUs  0m40.0s/4m0s  04.68 iters/s
+
+running (0m41.0s), 00/12 VUs, 82 complete and 0 interrupted iterations
+autoscaling   [  17% ] 00/12 VUs  0m41.0s/4m0s  04.90 iters/s
+
+running (0m42.0s), 01/12 VUs, 87 complete and 0 interrupted iterations
+autoscaling   [  17% ] 01/12 VUs  0m42.0s/4m0s  05.22 iters/s
+
+running (0m43.0s), 01/12 VUs, 92 complete and 0 interrupted iterations
+autoscaling   [  18% ] 01/12 VUs  0m43.0s/4m0s  05.46 iters/s
+
+running (0m44.0s), 00/12 VUs, 98 complete and 0 interrupted iterations
+autoscaling   [  18% ] 00/12 VUs  0m44.0s/4m0s  05.70 iters/s
+
+running (0m45.0s), 01/12 VUs, 103 complete and 0 interrupted iterations
+autoscaling   [  19% ] 01/12 VUs  0m45.0s/4m0s  05.98 iters/s
+
+running (0m46.0s), 01/12 VUs, 109 complete and 0 interrupted iterations
+autoscaling   [  19% ] 01/12 VUs  0m46.0s/4m0s  06.24 iters/s
+
+running (0m47.0s), 01/12 VUs, 116 complete and 0 interrupted iterations
+autoscaling   [  20% ] 01/12 VUs  0m47.0s/4m0s  06.53 iters/s
+
+running (0m48.0s), 02/12 VUs, 122 complete and 0 interrupted iterations
+autoscaling   [  20% ] 02/12 VUs  0m48.0s/4m0s  06.81 iters/s
+
+running (0m49.0s), 01/12 VUs, 129 complete and 0 interrupted iterations
+autoscaling   [  20% ] 01/12 VUs  0m49.0s/4m0s  07.04 iters/s
+
+running (0m50.0s), 02/12 VUs, 136 complete and 0 interrupted iterations
+autoscaling   [  21% ] 02/12 VUs  0m50.0s/4m0s  07.34 iters/s
+
+running (0m51.0s), 01/12 VUs, 144 complete and 0 interrupted iterations
+autoscaling   [  21% ] 01/12 VUs  0m51.0s/4m0s  07.59 iters/s
+
+running (0m52.0s), 02/12 VUs, 151 complete and 0 interrupted iterations
+autoscaling   [  22% ] 02/12 VUs  0m52.0s/4m0s  07.87 iters/s
+
+running (0m53.0s), 01/12 VUs, 160 complete and 0 interrupted iterations
+autoscaling   [  22% ] 01/12 VUs  0m53.0s/4m0s  08.13 iters/s
+
+running (0m54.0s), 04/12 VUs, 165 complete and 0 interrupted iterations
+autoscaling   [  22% ] 04/12 VUs  0m54.0s/4m0s  08.39 iters/s
+
+running (0m55.0s), 02/12 VUs, 176 complete and 0 interrupted iterations
+autoscaling   [  23% ] 02/12 VUs  0m55.0s/4m0s  08.67 iters/s
+
+running (0m56.0s), 01/12 VUs, 185 complete and 0 interrupted iterations
+autoscaling   [  23% ] 01/12 VUs  0m56.0s/4m0s  08.91 iters/s
+
+running (0m57.0s), 01/12 VUs, 194 complete and 0 interrupted iterations
+autoscaling   [  24% ] 01/12 VUs  0m57.0s/4m0s  09.18 iters/s
+
+running (0m58.0s), 03/12 VUs, 202 complete and 0 interrupted iterations
+autoscaling   [  24% ] 03/12 VUs  0m58.0s/4m0s  09.47 iters/s
+
+running (0m59.0s), 01/12 VUs, 213 complete and 0 interrupted iterations
+autoscaling   [  25% ] 01/12 VUs  0m59.0s/4m0s  09.72 iters/s
+
+running (1m00.0s), 04/12 VUs, 220 complete and 0 interrupted iterations
+autoscaling   [  25% ] 04/12 VUs  1m00.0s/4m0s  09.99 iters/s
+
+running (1m01.0s), 01/12 VUs, 233 complete and 0 interrupted iterations
+autoscaling   [  25% ] 01/12 VUs  1m01.0s/4m0s  10.00 iters/s
+
+running (1m02.0s), 02/12 VUs, 242 complete and 0 interrupted iterations
+autoscaling   [  26% ] 02/12 VUs  1m02.0s/4m0s  10.00 iters/s
+
+running (1m03.0s), 01/12 VUs, 253 complete and 0 interrupted iterations
+autoscaling   [  26% ] 01/12 VUs  1m03.0s/4m0s  10.00 iters/s
+
+running (1m04.0s), 02/12 VUs, 262 complete and 0 interrupted iterations
+autoscaling   [  27% ] 02/12 VUs  1m04.0s/4m0s  10.00 iters/s
+
+running (1m05.0s), 01/12 VUs, 273 complete and 0 interrupted iterations
+autoscaling   [  27% ] 01/12 VUs  1m05.0s/4m0s  10.00 iters/s
+
+running (1m06.0s), 01/12 VUs, 283 complete and 0 interrupted iterations
+autoscaling   [  27% ] 01/12 VUs  1m06.0s/4m0s  10.00 iters/s
+
+running (1m07.0s), 01/12 VUs, 293 complete and 0 interrupted iterations
+autoscaling   [  28% ] 01/12 VUs  1m07.0s/4m0s  10.00 iters/s
+
+running (1m08.0s), 02/12 VUs, 302 complete and 0 interrupted iterations
+autoscaling   [  28% ] 02/12 VUs  1m08.0s/4m0s  10.00 iters/s
+
+running (1m09.0s), 02/12 VUs, 312 complete and 0 interrupted iterations
+autoscaling   [  29% ] 02/12 VUs  1m09.0s/4m0s  10.00 iters/s
+
+running (1m10.0s), 02/12 VUs, 322 complete and 0 interrupted iterations
+autoscaling   [  29% ] 02/12 VUs  1m10.0s/4m0s  10.00 iters/s
+
+running (1m11.0s), 01/12 VUs, 333 complete and 0 interrupted iterations
+autoscaling   [  30% ] 01/12 VUs  1m11.0s/4m0s  10.00 iters/s
+
+running (1m12.0s), 01/12 VUs, 343 complete and 0 interrupted iterations
+autoscaling   [  30% ] 01/12 VUs  1m12.0s/4m0s  10.00 iters/s
+
+running (1m13.0s), 01/12 VUs, 353 complete and 0 interrupted iterations
+autoscaling   [  30% ] 01/12 VUs  1m13.0s/4m0s  10.00 iters/s
+
+running (1m14.0s), 01/12 VUs, 363 complete and 0 interrupted iterations
+autoscaling   [  31% ] 01/12 VUs  1m14.0s/4m0s  10.00 iters/s
+
+running (1m15.0s), 02/12 VUs, 372 complete and 0 interrupted iterations
+autoscaling   [  31% ] 02/12 VUs  1m15.0s/4m0s  10.00 iters/s
+
+running (1m16.0s), 01/12 VUs, 383 complete and 0 interrupted iterations
+autoscaling   [  32% ] 01/12 VUs  1m16.0s/4m0s  10.00 iters/s
+
+running (1m17.0s), 01/12 VUs, 393 complete and 0 interrupted iterations
+autoscaling   [  32% ] 01/12 VUs  1m17.0s/4m0s  10.00 iters/s
+
+running (1m18.0s), 02/12 VUs, 402 complete and 0 interrupted iterations
+autoscaling   [  32% ] 02/12 VUs  1m18.0s/4m0s  10.00 iters/s
+
+running (1m19.0s), 02/12 VUs, 412 complete and 0 interrupted iterations
+autoscaling   [  33% ] 02/12 VUs  1m19.0s/4m0s  10.00 iters/s
+
+running (1m20.0s), 01/12 VUs, 423 complete and 0 interrupted iterations
+autoscaling   [  33% ] 01/12 VUs  1m20.0s/4m0s  10.00 iters/s
+
+running (1m21.0s), 02/12 VUs, 432 complete and 0 interrupted iterations
+autoscaling   [  34% ] 02/12 VUs  1m21.0s/4m0s  10.00 iters/s
+
+running (1m22.0s), 02/12 VUs, 442 complete and 0 interrupted iterations
+autoscaling   [  34% ] 02/12 VUs  1m22.0s/4m0s  10.00 iters/s
+
+running (1m23.0s), 02/12 VUs, 452 complete and 0 interrupted iterations
+autoscaling   [  35% ] 02/12 VUs  1m23.0s/4m0s  10.00 iters/s
+
+running (1m24.0s), 02/12 VUs, 462 complete and 0 interrupted iterations
+autoscaling   [  35% ] 02/12 VUs  1m24.0s/4m0s  10.00 iters/s
+
+running (1m25.0s), 02/12 VUs, 472 complete and 0 interrupted iterations
+autoscaling   [  35% ] 02/12 VUs  1m25.0s/4m0s  10.00 iters/s
+
+running (1m26.0s), 02/12 VUs, 482 complete and 0 interrupted iterations
+autoscaling   [  36% ] 02/12 VUs  1m26.0s/4m0s  10.00 iters/s
+
+running (1m27.0s), 02/12 VUs, 492 complete and 0 interrupted iterations
+autoscaling   [  36% ] 02/12 VUs  1m27.0s/4m0s  10.00 iters/s
+
+running (1m28.0s), 02/12 VUs, 502 complete and 0 interrupted iterations
+autoscaling   [  37% ] 02/12 VUs  1m28.0s/4m0s  10.00 iters/s
+
+running (1m29.0s), 02/12 VUs, 512 complete and 0 interrupted iterations
+autoscaling   [  37% ] 02/12 VUs  1m29.0s/4m0s  10.00 iters/s
+
+running (1m30.0s), 03/12 VUs, 521 complete and 0 interrupted iterations
+autoscaling   [  37% ] 03/12 VUs  1m30.0s/4m0s  10.00 iters/s
+
+running (1m31.0s), 01/12 VUs, 533 complete and 0 interrupted iterations
+autoscaling   [  38% ] 01/12 VUs  1m31.0s/4m0s  10.00 iters/s
+
+running (1m32.0s), 01/12 VUs, 543 complete and 0 interrupted iterations
+autoscaling   [  38% ] 01/12 VUs  1m32.0s/4m0s  10.00 iters/s
+
+running (1m33.0s), 02/12 VUs, 552 complete and 0 interrupted iterations
+autoscaling   [  39% ] 02/12 VUs  1m33.0s/4m0s  10.00 iters/s
+
+running (1m34.0s), 02/12 VUs, 562 complete and 0 interrupted iterations
+autoscaling   [  39% ] 02/12 VUs  1m34.0s/4m0s  10.00 iters/s
+
+running (1m35.0s), 02/12 VUs, 572 complete and 0 interrupted iterations
+autoscaling   [  40% ] 02/12 VUs  1m35.0s/4m0s  10.00 iters/s
+
+running (1m36.0s), 02/12 VUs, 582 complete and 0 interrupted iterations
+autoscaling   [  40% ] 02/12 VUs  1m36.0s/4m0s  10.00 iters/s
+
+running (1m37.0s), 02/12 VUs, 592 complete and 0 interrupted iterations
+autoscaling   [  40% ] 02/12 VUs  1m37.0s/4m0s  10.00 iters/s
+
+running (1m38.0s), 01/12 VUs, 603 complete and 0 interrupted iterations
+autoscaling   [  41% ] 01/12 VUs  1m38.0s/4m0s  10.00 iters/s
+
+running (1m39.0s), 01/12 VUs, 613 complete and 0 interrupted iterations
+autoscaling   [  41% ] 01/12 VUs  1m39.0s/4m0s  10.00 iters/s
+
+running (1m40.0s), 02/12 VUs, 622 complete and 0 interrupted iterations
+autoscaling   [  42% ] 02/12 VUs  1m40.0s/4m0s  10.00 iters/s
+
+running (1m41.0s), 01/12 VUs, 633 complete and 0 interrupted iterations
+autoscaling   [  42% ] 01/12 VUs  1m41.0s/4m0s  10.00 iters/s
+
+running (1m42.0s), 01/12 VUs, 643 complete and 0 interrupted iterations
+autoscaling   [  42% ] 01/12 VUs  1m42.0s/4m0s  10.00 iters/s
+
+running (1m43.0s), 01/12 VUs, 653 complete and 0 interrupted iterations
+autoscaling   [  43% ] 01/12 VUs  1m43.0s/4m0s  10.00 iters/s
+
+running (1m44.0s), 01/12 VUs, 663 complete and 0 interrupted iterations
+autoscaling   [  43% ] 01/12 VUs  1m44.0s/4m0s  10.00 iters/s
+
+running (1m45.0s), 01/12 VUs, 673 complete and 0 interrupted iterations
+autoscaling   [  44% ] 01/12 VUs  1m45.0s/4m0s  10.00 iters/s
+
+running (1m46.0s), 01/12 VUs, 683 complete and 0 interrupted iterations
+autoscaling   [  44% ] 01/12 VUs  1m46.0s/4m0s  10.00 iters/s
+
+running (1m47.0s), 01/12 VUs, 693 complete and 0 interrupted iterations
+autoscaling   [  45% ] 01/12 VUs  1m47.0s/4m0s  10.00 iters/s
+
+running (1m48.0s), 01/12 VUs, 703 complete and 0 interrupted iterations
+autoscaling   [  45% ] 01/12 VUs  1m48.0s/4m0s  10.00 iters/s
+
+running (1m49.0s), 02/12 VUs, 712 complete and 0 interrupted iterations
+autoscaling   [  45% ] 02/12 VUs  1m49.0s/4m0s  10.00 iters/s
+
+running (1m50.0s), 01/12 VUs, 723 complete and 0 interrupted iterations
+autoscaling   [  46% ] 01/12 VUs  1m50.0s/4m0s  10.00 iters/s
+
+running (1m51.0s), 01/12 VUs, 733 complete and 0 interrupted iterations
+autoscaling   [  46% ] 01/12 VUs  1m51.0s/4m0s  10.00 iters/s
+
+running (1m52.0s), 01/12 VUs, 743 complete and 0 interrupted iterations
+autoscaling   [  47% ] 01/12 VUs  1m52.0s/4m0s  10.00 iters/s
+
+running (1m53.0s), 01/12 VUs, 753 complete and 0 interrupted iterations
+autoscaling   [  47% ] 01/12 VUs  1m53.0s/4m0s  10.00 iters/s
+
+running (1m54.0s), 03/12 VUs, 761 complete and 0 interrupted iterations
+autoscaling   [  47% ] 03/12 VUs  1m54.0s/4m0s  10.00 iters/s
+
+running (1m55.0s), 02/12 VUs, 772 complete and 0 interrupted iterations
+autoscaling   [  48% ] 02/12 VUs  1m55.0s/4m0s  10.00 iters/s
+
+running (1m56.0s), 01/12 VUs, 783 complete and 0 interrupted iterations
+autoscaling   [  48% ] 01/12 VUs  1m56.0s/4m0s  10.00 iters/s
+
+running (1m57.0s), 02/12 VUs, 792 complete and 0 interrupted iterations
+autoscaling   [  49% ] 02/12 VUs  1m57.0s/4m0s  10.00 iters/s
+
+running (1m58.0s), 02/12 VUs, 802 complete and 0 interrupted iterations
+autoscaling   [  49% ] 02/12 VUs  1m58.0s/4m0s  10.00 iters/s
+
+running (1m59.0s), 02/12 VUs, 812 complete and 0 interrupted iterations
+autoscaling   [  50% ] 02/12 VUs  1m59.0s/4m0s  10.00 iters/s
+
+running (2m00.0s), 02/12 VUs, 822 complete and 0 interrupted iterations
+autoscaling   [  50% ] 02/12 VUs  2m00.0s/4m0s  10.00 iters/s
+
+running (2m01.0s), 01/12 VUs, 833 complete and 0 interrupted iterations
+autoscaling   [  50% ] 01/12 VUs  2m01.0s/4m0s  10.00 iters/s
+
+running (2m02.0s), 01/12 VUs, 843 complete and 0 interrupted iterations
+autoscaling   [  51% ] 01/12 VUs  2m02.0s/4m0s  10.00 iters/s
+
+running (2m03.0s), 02/12 VUs, 852 complete and 0 interrupted iterations
+autoscaling   [  51% ] 02/12 VUs  2m03.0s/4m0s  10.00 iters/s
+
+running (2m04.0s), 02/12 VUs, 862 complete and 0 interrupted iterations
+autoscaling   [  52% ] 02/12 VUs  2m04.0s/4m0s  10.00 iters/s
+
+running (2m05.0s), 01/12 VUs, 873 complete and 0 interrupted iterations
+autoscaling   [  52% ] 01/12 VUs  2m05.0s/4m0s  10.00 iters/s
+
+running (2m06.0s), 01/12 VUs, 883 complete and 0 interrupted iterations
+autoscaling   [  52% ] 01/12 VUs  2m06.0s/4m0s  10.00 iters/s
+
+running (2m07.0s), 02/12 VUs, 892 complete and 0 interrupted iterations
+autoscaling   [  53% ] 02/12 VUs  2m07.0s/4m0s  10.00 iters/s
+
+running (2m08.0s), 01/12 VUs, 903 complete and 0 interrupted iterations
+autoscaling   [  53% ] 01/12 VUs  2m08.0s/4m0s  10.00 iters/s
+
+running (2m09.0s), 02/12 VUs, 912 complete and 0 interrupted iterations
+autoscaling   [  54% ] 02/12 VUs  2m09.0s/4m0s  10.00 iters/s
+
+running (2m10.0s), 01/12 VUs, 923 complete and 0 interrupted iterations
+autoscaling   [  54% ] 01/12 VUs  2m10.0s/4m0s  10.00 iters/s
+
+running (2m11.0s), 01/12 VUs, 933 complete and 0 interrupted iterations
+autoscaling   [  55% ] 01/12 VUs  2m11.0s/4m0s  10.00 iters/s
+
+running (2m12.0s), 03/12 VUs, 941 complete and 0 interrupted iterations
+autoscaling   [  55% ] 03/12 VUs  2m12.0s/4m0s  10.00 iters/s
+
+running (2m13.0s), 01/12 VUs, 953 complete and 0 interrupted iterations
+autoscaling   [  55% ] 01/12 VUs  2m13.0s/4m0s  10.00 iters/s
+
+running (2m14.0s), 01/12 VUs, 963 complete and 0 interrupted iterations
+autoscaling   [  56% ] 01/12 VUs  2m14.0s/4m0s  10.00 iters/s
+
+running (2m15.0s), 01/12 VUs, 973 complete and 0 interrupted iterations
+autoscaling   [  56% ] 01/12 VUs  2m15.0s/4m0s  10.00 iters/s
+
+running (2m16.0s), 01/12 VUs, 983 complete and 0 interrupted iterations
+autoscaling   [  57% ] 01/12 VUs  2m16.0s/4m0s  10.00 iters/s
+
+running (2m17.0s), 01/12 VUs, 993 complete and 0 interrupted iterations
+autoscaling   [  57% ] 01/12 VUs  2m17.0s/4m0s  10.00 iters/s
+
+running (2m18.0s), 02/12 VUs, 1002 complete and 0 interrupted iterations
+autoscaling   [  57% ] 02/12 VUs  2m18.0s/4m0s  10.00 iters/s
+
+running (2m19.0s), 02/12 VUs, 1012 complete and 0 interrupted iterations
+autoscaling   [  58% ] 02/12 VUs  2m19.0s/4m0s  10.00 iters/s
+
+running (2m20.0s), 02/12 VUs, 1022 complete and 0 interrupted iterations
+autoscaling   [  58% ] 02/12 VUs  2m20.0s/4m0s  10.00 iters/s
+
+running (2m21.0s), 02/12 VUs, 1032 complete and 0 interrupted iterations
+autoscaling   [  59% ] 02/12 VUs  2m21.0s/4m0s  10.00 iters/s
+
+running (2m22.0s), 02/12 VUs, 1042 complete and 0 interrupted iterations
+autoscaling   [  59% ] 02/12 VUs  2m22.0s/4m0s  10.00 iters/s
+
+running (2m23.0s), 02/12 VUs, 1052 complete and 0 interrupted iterations
+autoscaling   [  60% ] 02/12 VUs  2m23.0s/4m0s  10.00 iters/s
+
+running (2m24.0s), 01/12 VUs, 1063 complete and 0 interrupted iterations
+autoscaling   [  60% ] 01/12 VUs  2m24.0s/4m0s  10.00 iters/s
+
+running (2m25.0s), 01/12 VUs, 1073 complete and 0 interrupted iterations
+autoscaling   [  60% ] 01/12 VUs  2m25.0s/4m0s  10.00 iters/s
+
+running (2m26.0s), 02/12 VUs, 1082 complete and 0 interrupted iterations
+autoscaling   [  61% ] 02/12 VUs  2m26.0s/4m0s  10.00 iters/s
+
+running (2m27.0s), 01/12 VUs, 1093 complete and 0 interrupted iterations
+autoscaling   [  61% ] 01/12 VUs  2m27.0s/4m0s  10.00 iters/s
+
+running (2m28.0s), 03/12 VUs, 1101 complete and 0 interrupted iterations
+autoscaling   [  62% ] 03/12 VUs  2m28.0s/4m0s  10.00 iters/s
+
+running (2m29.0s), 01/12 VUs, 1113 complete and 0 interrupted iterations
+autoscaling   [  62% ] 01/12 VUs  2m29.0s/4m0s  10.00 iters/s
+
+running (2m30.0s), 02/12 VUs, 1122 complete and 0 interrupted iterations
+autoscaling   [  62% ] 02/12 VUs  2m30.0s/4m0s  10.00 iters/s
+
+running (2m31.0s), 01/12 VUs, 1133 complete and 0 interrupted iterations
+autoscaling   [  63% ] 01/12 VUs  2m31.0s/4m0s  10.00 iters/s
+
+running (2m32.0s), 01/12 VUs, 1143 complete and 0 interrupted iterations
+autoscaling   [  63% ] 01/12 VUs  2m32.0s/4m0s  10.00 iters/s
+
+running (2m33.0s), 01/12 VUs, 1153 complete and 0 interrupted iterations
+autoscaling   [  64% ] 01/12 VUs  2m33.0s/4m0s  10.00 iters/s
+
+running (2m34.0s), 01/12 VUs, 1163 complete and 0 interrupted iterations
+autoscaling   [  64% ] 01/12 VUs  2m34.0s/4m0s  10.00 iters/s
+
+running (2m35.0s), 02/12 VUs, 1172 complete and 0 interrupted iterations
+autoscaling   [  65% ] 02/12 VUs  2m35.0s/4m0s  10.00 iters/s
+
+running (2m36.0s), 01/12 VUs, 1183 complete and 0 interrupted iterations
+autoscaling   [  65% ] 01/12 VUs  2m36.0s/4m0s  10.00 iters/s
+
+running (2m37.0s), 02/12 VUs, 1192 complete and 0 interrupted iterations
+autoscaling   [  65% ] 02/12 VUs  2m37.0s/4m0s  10.00 iters/s
+
+running (2m38.0s), 01/12 VUs, 1203 complete and 0 interrupted iterations
+autoscaling   [  66% ] 01/12 VUs  2m38.0s/4m0s  10.00 iters/s
+
+running (2m39.0s), 02/12 VUs, 1212 complete and 0 interrupted iterations
+autoscaling   [  66% ] 02/12 VUs  2m39.0s/4m0s  10.00 iters/s
+
+running (2m40.0s), 02/12 VUs, 1222 complete and 0 interrupted iterations
+autoscaling   [  67% ] 02/12 VUs  2m40.0s/4m0s  10.00 iters/s
+
+running (2m41.0s), 02/12 VUs, 1232 complete and 0 interrupted iterations
+autoscaling   [  67% ] 02/12 VUs  2m41.0s/4m0s  10.00 iters/s
+
+running (2m42.0s), 01/12 VUs, 1243 complete and 0 interrupted iterations
+autoscaling   [  67% ] 01/12 VUs  2m42.0s/4m0s  10.00 iters/s
+
+running (2m43.0s), 02/12 VUs, 1252 complete and 0 interrupted iterations
+autoscaling   [  68% ] 02/12 VUs  2m43.0s/4m0s  10.00 iters/s
+
+running (2m44.0s), 02/12 VUs, 1262 complete and 0 interrupted iterations
+autoscaling   [  68% ] 02/12 VUs  2m44.0s/4m0s  10.00 iters/s
+
+running (2m45.0s), 01/12 VUs, 1273 complete and 0 interrupted iterations
+autoscaling   [  69% ] 01/12 VUs  2m45.0s/4m0s  10.00 iters/s
+
+running (2m46.0s), 03/12 VUs, 1281 complete and 0 interrupted iterations
+autoscaling   [  69% ] 03/12 VUs  2m46.0s/4m0s  10.00 iters/s
+
+running (2m47.0s), 01/12 VUs, 1293 complete and 0 interrupted iterations
+autoscaling   [  70% ] 01/12 VUs  2m47.0s/4m0s  10.00 iters/s
+
+running (2m48.0s), 01/12 VUs, 1303 complete and 0 interrupted iterations
+autoscaling   [  70% ] 01/12 VUs  2m48.0s/4m0s  10.00 iters/s
+
+running (2m49.0s), 02/12 VUs, 1312 complete and 0 interrupted iterations
+autoscaling   [  70% ] 02/12 VUs  2m49.0s/4m0s  10.00 iters/s
+
+running (2m50.0s), 01/12 VUs, 1323 complete and 0 interrupted iterations
+autoscaling   [  71% ] 01/12 VUs  2m50.0s/4m0s  10.00 iters/s
+
+running (2m51.0s), 02/12 VUs, 1332 complete and 0 interrupted iterations
+autoscaling   [  71% ] 02/12 VUs  2m51.0s/4m0s  10.00 iters/s
+
+running (2m52.0s), 05/12 VUs, 1339 complete and 0 interrupted iterations
+autoscaling   [  72% ] 05/12 VUs  2m52.0s/4m0s  10.00 iters/s
+
+running (2m53.0s), 02/12 VUs, 1352 complete and 0 interrupted iterations
+autoscaling   [  72% ] 02/12 VUs  2m53.0s/4m0s  10.00 iters/s
+
+running (2m54.0s), 01/12 VUs, 1363 complete and 0 interrupted iterations
+autoscaling   [  72% ] 01/12 VUs  2m54.0s/4m0s  10.00 iters/s
+
+running (2m55.0s), 02/12 VUs, 1372 complete and 0 interrupted iterations
+autoscaling   [  73% ] 02/12 VUs  2m55.0s/4m0s  10.00 iters/s
+
+running (2m56.0s), 02/12 VUs, 1382 complete and 0 interrupted iterations
+autoscaling   [  73% ] 02/12 VUs  2m56.0s/4m0s  10.00 iters/s
+
+running (2m57.0s), 01/12 VUs, 1393 complete and 0 interrupted iterations
+autoscaling   [  74% ] 01/12 VUs  2m57.0s/4m0s  10.00 iters/s
+
+running (2m58.0s), 02/12 VUs, 1402 complete and 0 interrupted iterations
+autoscaling   [  74% ] 02/12 VUs  2m58.0s/4m0s  10.00 iters/s
+
+running (2m59.0s), 02/12 VUs, 1412 complete and 0 interrupted iterations
+autoscaling   [  75% ] 02/12 VUs  2m59.0s/4m0s  10.00 iters/s
+
+running (3m00.0s), 01/12 VUs, 1423 complete and 0 interrupted iterations
+autoscaling   [  75% ] 01/12 VUs  3m00.0s/4m0s  10.00 iters/s
+
+running (3m01.0s), 01/12 VUs, 1433 complete and 0 interrupted iterations
+autoscaling   [  75% ] 01/12 VUs  3m01.0s/4m0s  09.74 iters/s
+
+running (3m02.0s), 03/12 VUs, 1441 complete and 0 interrupted iterations
+autoscaling   [  76% ] 03/12 VUs  3m02.0s/4m0s  09.47 iters/s
+
+running (3m03.0s), 01/12 VUs, 1452 complete and 0 interrupted iterations
+autoscaling   [  76% ] 01/12 VUs  3m03.0s/4m0s  09.21 iters/s
+
+running (3m04.0s), 01/12 VUs, 1461 complete and 0 interrupted iterations
+autoscaling   [  77% ] 01/12 VUs  3m04.0s/4m0s  08.94 iters/s
+
+running (3m05.0s), 02/12 VUs, 1469 complete and 0 interrupted iterations
+autoscaling   [  77% ] 02/12 VUs  3m05.0s/4m0s  08.67 iters/s
+
+running (3m06.0s), 01/12 VUs, 1478 complete and 0 interrupted iterations
+autoscaling   [  77% ] 01/12 VUs  3m06.0s/4m0s  08.42 iters/s
+
+running (3m07.0s), 02/12 VUs, 1486 complete and 0 interrupted iterations
+autoscaling   [  78% ] 02/12 VUs  3m07.0s/4m0s  08.13 iters/s
+
+running (3m08.0s), 02/12 VUs, 1494 complete and 0 interrupted iterations
+autoscaling   [  78% ] 02/12 VUs  3m08.0s/4m0s  07.87 iters/s
+
+running (3m09.0s), 02/12 VUs, 1501 complete and 0 interrupted iterations
+autoscaling   [  79% ] 02/12 VUs  3m09.0s/4m0s  07.62 iters/s
+
+running (3m10.0s), 01/12 VUs, 1510 complete and 0 interrupted iterations
+autoscaling   [  79% ] 01/12 VUs  3m10.0s/4m0s  07.34 iters/s
+
+running (3m11.0s), 01/12 VUs, 1517 complete and 0 interrupted iterations
+autoscaling   [  80% ] 01/12 VUs  3m11.0s/4m0s  07.08 iters/s
+
+running (3m12.0s), 01/12 VUs, 1524 complete and 0 interrupted iterations
+autoscaling   [  80% ] 01/12 VUs  3m12.0s/4m0s  06.81 iters/s
+
+running (3m13.0s), 02/12 VUs, 1530 complete and 0 interrupted iterations
+autoscaling   [  80% ] 02/12 VUs  3m13.0s/4m0s  06.53 iters/s
+
+running (3m14.0s), 01/12 VUs, 1537 complete and 0 interrupted iterations
+autoscaling   [  81% ] 01/12 VUs  3m14.0s/4m0s  06.28 iters/s
+
+running (3m15.0s), 02/12 VUs, 1542 complete and 0 interrupted iterations
+autoscaling   [  81% ] 02/12 VUs  3m15.0s/4m0s  06.02 iters/s
+
+running (3m16.0s), 01/12 VUs, 1549 complete and 0 interrupted iterations
+autoscaling   [  82% ] 01/12 VUs  3m16.0s/4m0s  05.75 iters/s
+
+running (3m17.0s), 01/12 VUs, 1555 complete and 0 interrupted iterations
+autoscaling   [  82% ] 01/12 VUs  3m17.0s/4m0s  05.46 iters/s
+
+running (3m18.0s), 01/12 VUs, 1560 complete and 0 interrupted iterations
+autoscaling   [  82% ] 01/12 VUs  3m18.0s/4m0s  05.22 iters/s
+
+running (3m19.0s), 01/12 VUs, 1565 complete and 0 interrupted iterations
+autoscaling   [  83% ] 01/12 VUs  3m19.0s/4m0s  04.95 iters/s
+
+running (3m20.0s), 01/12 VUs, 1570 complete and 0 interrupted iterations
+autoscaling   [  83% ] 01/12 VUs  3m20.0s/4m0s  04.68 iters/s
+
+running (3m21.0s), 01/12 VUs, 1575 complete and 0 interrupted iterations
+autoscaling   [  84% ] 01/12 VUs  3m21.0s/4m0s  04.38 iters/s
+
+running (3m22.0s), 01/12 VUs, 1579 complete and 0 interrupted iterations
+autoscaling   [  84% ] 01/12 VUs  3m22.0s/4m0s  04.13 iters/s
+
+running (3m23.0s), 01/12 VUs, 1583 complete and 0 interrupted iterations
+autoscaling   [  85% ] 01/12 VUs  3m23.0s/4m0s  03.86 iters/s
+
+running (3m24.0s), 01/12 VUs, 1587 complete and 0 interrupted iterations
+autoscaling   [  85% ] 01/12 VUs  3m24.0s/4m0s  03.58 iters/s
+
+running (3m25.0s), 00/12 VUs, 1591 complete and 0 interrupted iterations
+autoscaling   [  85% ] 00/12 VUs  3m25.0s/4m0s  03.35 iters/s
+
+running (3m26.0s), 00/12 VUs, 1594 complete and 0 interrupted iterations
+autoscaling   [  86% ] 00/12 VUs  3m26.0s/4m0s  03.10 iters/s
+
+running (3m27.0s), 00/12 VUs, 1597 complete and 0 interrupted iterations
+autoscaling   [  86% ] 00/12 VUs  3m27.0s/4m0s  02.83 iters/s
+
+running (3m28.0s), 01/12 VUs, 1599 complete and 0 interrupted iterations
+autoscaling   [  87% ] 01/12 VUs  3m28.0s/4m0s  02.53 iters/s
+
+running (3m29.0s), 00/12 VUs, 1602 complete and 0 interrupted iterations
+autoscaling   [  87% ] 00/12 VUs  3m29.0s/4m0s  02.31 iters/s
+
+running (3m30.0s), 00/12 VUs, 1604 complete and 0 interrupted iterations
+autoscaling   [  87% ] 00/12 VUs  3m30.0s/4m0s  02.06 iters/s
+
+running (3m31.0s), 00/12 VUs, 1606 complete and 0 interrupted iterations
+autoscaling   [  88% ] 00/12 VUs  3m31.0s/4m0s  01.95 iters/s
+
+running (3m32.0s), 00/12 VUs, 1608 complete and 0 interrupted iterations
+autoscaling   [  88% ] 00/12 VUs  3m32.0s/4m0s  01.88 iters/s
+
+running (3m33.0s), 00/12 VUs, 1610 complete and 0 interrupted iterations
+autoscaling   [  89% ] 00/12 VUs  3m33.0s/4m0s  01.81 iters/s
+
+running (3m34.0s), 00/12 VUs, 1612 complete and 0 interrupted iterations
+autoscaling   [  89% ] 00/12 VUs  3m34.0s/4m0s  01.73 iters/s
+
+running (3m35.0s), 01/12 VUs, 1613 complete and 0 interrupted iterations
+autoscaling   [  90% ] 01/12 VUs  3m35.0s/4m0s  01.65 iters/s
+
+running (3m36.0s), 00/12 VUs, 1615 complete and 0 interrupted iterations
+autoscaling   [  90% ] 00/12 VUs  3m36.0s/4m0s  01.61 iters/s
+
+running (3m37.0s), 00/12 VUs, 1617 complete and 0 interrupted iterations
+autoscaling   [  90% ] 00/12 VUs  3m37.0s/4m0s  01.53 iters/s
+
+running (3m38.0s), 00/12 VUs, 1618 complete and 0 interrupted iterations
+autoscaling   [  91% ] 00/12 VUs  3m38.0s/4m0s  01.48 iters/s
+
+running (3m39.0s), 00/12 VUs, 1620 complete and 0 interrupted iterations
+autoscaling   [  91% ] 00/12 VUs  3m39.0s/4m0s  01.39 iters/s
+
+running (3m40.0s), 00/12 VUs, 1621 complete and 0 interrupted iterations
+autoscaling   [  92% ] 00/12 VUs  3m40.0s/4m0s  01.34 iters/s
+
+running (3m41.0s), 00/12 VUs, 1622 complete and 0 interrupted iterations
+autoscaling   [  92% ] 00/12 VUs  3m41.0s/4m0s  01.29 iters/s
+
+running (3m42.0s), 01/12 VUs, 1623 complete and 0 interrupted iterations
+autoscaling   [  92% ] 01/12 VUs  3m42.0s/4m0s  01.18 iters/s
+
+running (3m43.0s), 00/12 VUs, 1625 complete and 0 interrupted iterations
+autoscaling   [  93% ] 00/12 VUs  3m43.0s/4m0s  01.13 iters/s
+
+running (3m44.0s), 00/12 VUs, 1626 complete and 0 interrupted iterations
+autoscaling   [  93% ] 00/12 VUs  3m44.0s/4m0s  01.06 iters/s
+
+running (3m45.0s), 00/12 VUs, 1627 complete and 0 interrupted iterations
+autoscaling   [  94% ] 00/12 VUs  3m45.0s/4m0s  01.00 iters/s
+
+running (3m46.0s), 00/12 VUs, 1628 complete and 0 interrupted iterations
+autoscaling   [  94% ] 00/12 VUs  3m46.0s/4m0s  00.93 iters/s
+
+running (3m47.0s), 00/12 VUs, 1629 complete and 0 interrupted iterations
+autoscaling   [  95% ] 00/12 VUs  3m47.0s/4m0s  00.86 iters/s
+
+running (3m48.0s), 00/12 VUs, 1630 complete and 0 interrupted iterations
+autoscaling   [  95% ] 00/12 VUs  3m48.0s/4m0s  00.77 iters/s
+
+running (3m49.0s), 00/12 VUs, 1630 complete and 0 interrupted iterations
+autoscaling   [  95% ] 00/12 VUs  3m49.0s/4m0s  00.77 iters/s
+
+running (3m50.0s), 00/12 VUs, 1631 complete and 0 interrupted iterations
+autoscaling   [  96% ] 00/12 VUs  3m50.0s/4m0s  00.68 iters/s
+
+running (3m51.0s), 00/12 VUs, 1632 complete and 0 interrupted iterations
+autoscaling   [  96% ] 00/12 VUs  3m51.0s/4m0s  00.57 iters/s
+
+running (3m52.0s), 00/12 VUs, 1632 complete and 0 interrupted iterations
+autoscaling   [  97% ] 00/12 VUs  3m52.0s/4m0s  00.57 iters/s
+
+running (3m53.0s), 00/12 VUs, 1633 complete and 0 interrupted iterations
+autoscaling   [  97% ] 00/12 VUs  3m53.0s/4m0s  00.44 iters/s
+
+running (3m54.0s), 00/12 VUs, 1633 complete and 0 interrupted iterations
+autoscaling   [  97% ] 00/12 VUs  3m54.0s/4m0s  00.44 iters/s
+
+running (3m55.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling   [  98% ] 00/12 VUs  3m55.0s/4m0s  00.18 iters/s
+
+running (3m56.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling   [  98% ] 00/12 VUs  3m56.0s/4m0s  00.18 iters/s
+
+running (3m57.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling   [  99% ] 00/12 VUs  3m57.0s/4m0s  00.18 iters/s
+
+running (3m58.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling   [  99% ] 00/12 VUs  3m58.0s/4m0s  00.18 iters/s
+
+running (3m59.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling   [ 100% ] 00/12 VUs  3m59.0s/4m0s  00.18 iters/s
+
+running (4m00.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling   [ 100% ] 00/12 VUs  4m00.0s/4m0s  00.18 iters/s
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    http_req_duration
+    ✓ 'p(95)<300' p(95)=282.51ms
+
+    http_req_failed
+    ✓ 'rate<0.001' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1634    6.808226/s
+    checks_succeeded...: 100.00% 1634 out of 1634
+    checks_failed......: 0.00%   0 out of 1634
+
+    ✓ HTTP status is 200
+
+    HTTP
+    http_req_duration..............: avg=180.31ms min=100.81ms med=156.62ms max=638.05ms p(90)=254.38ms p(95)=282.51ms
+      { expected_response:true }...: avg=180.31ms min=100.81ms med=156.62ms max=638.05ms p(90)=254.38ms p(95)=282.51ms
+    http_req_failed................: 0.00%  0 out of 1634
+    http_reqs......................: 1634   6.808226/s
+
+    EXECUTION
+    dropped_iterations.............: 0      0/s
+    iteration_duration.............: avg=180.64ms min=100.95ms med=156.88ms max=638.24ms p(90)=254.61ms p(95)=282.74ms
+    iterations.....................: 1634   6.808226/s
+    vus............................: 0      min=0         max=5 
+    vus_max........................: 12     min=12        max=12
+
+    NETWORK
+    data_received..................: 351 kB 1.5 kB/s
+    data_sent......................: 234 kB 974 B/s
+
+
+
+
+running (4m00.0s), 00/12 VUs, 1634 complete and 0 interrupted iterations
+autoscaling ✓ [ 100% ] 00/12 VUs  4m0s  00.18 iters/s
